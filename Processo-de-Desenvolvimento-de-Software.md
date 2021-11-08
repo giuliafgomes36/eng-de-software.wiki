@@ -19,7 +19,7 @@ Para exemplificar o processo desenvolvido, fizemos uso da montagem em diagramas.
 
 É importante evidenciar que as etapas em verde indicam o início do processo enquanto as etapas em vermelho indicam o final, seja ele a entrega do projeto ou sua não execução. 
 
-![Diagrama processo de desenvolvimento de software](images/diagrama_processo.png)
+![Diagrama processo de desenvolvimento de software](imagens/diagrama_processo.png)
 
 ### Etapas
 
